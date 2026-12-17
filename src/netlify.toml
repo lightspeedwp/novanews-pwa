@@ -9,7 +9,7 @@
   publish = "dist"
   
   # Node.js version for consistent builds
-  environment = { NODE_VERSION = "18" }
+  environment = { NODE_VERSION = "26" }
 
 [functions]
   # Directory containing serverless functions

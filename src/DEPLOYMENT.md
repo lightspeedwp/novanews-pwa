@@ -4,7 +4,7 @@ This guide covers deploying the NovaNews Progressive Web App to Netlify with ful
 
 ## Prerequisites
 
-- Node.js 18+ installed locally
+- Node.js 26+ installed locally
 - Git repository connected to GitHub/GitLab/Bitbucket
 - Netlify account
 
@@ -32,7 +32,7 @@ This guide covers deploying the NovaNews Progressive Web App to Netlify with ful
 2. **Configure Build Settings**:
    - Build command: `npm run build`
    - Publish directory: `dist`
-   - Node version: `18` (set in environment variables as `NODE_VERSION=18`)
+   - Node version: `26` (set in environment variables as `NODE_VERSION=26`)
 
 3. **Deploy**:
    - Click "Deploy site"

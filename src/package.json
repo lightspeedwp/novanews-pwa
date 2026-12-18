@@ -16,7 +16,7 @@
     "lucide-react": "^0.263.1",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.0.0",
-    "tailwind-merge": "^1.14.0",
+    "tailwind-merge": "^3.7.3",
     "sonner": "2.0.8",
     "react-hook-form": "7.93.0"
   },
